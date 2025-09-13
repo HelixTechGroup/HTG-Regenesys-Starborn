@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<PapyrusProject xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Output="S:\SteamLibrary\steamapps\common\Starfield\Data\Scripts" Flags="S:\SteamLibrary\steamapps\common\Starfield\Data\Scripts\Source\Starfield_Papyrus_Flags.flg" xmlns="PapyrusProject.xsd">
+  <Imports>
+  	<Import>S:\SteamLibrary\steamapps\common\Starfield\Data\Scripts\Source</Import>
+  </Imports>
+  <Scripts>
+  </Scripts>
+</PapyrusProject>
